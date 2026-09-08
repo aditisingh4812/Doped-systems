@@ -1,0 +1,52 @@
+{
+  "title": "Computational Molecular Geometries for Doped Organic Dyes",
+  "upload_type": "dataset",
+  "description": "Molecular geometries in XYZ format for systematically doped organic dyes investigated in computational studies of electronic structure, frontier-orbital modulation, charge transfer, excited-state properties, and dye-sensitized solar cells.",
+  "creators": [
+    {
+      "name": "Singh, Aditi",
+      "affiliation": "Nicolaus Copernicus University in Toruń"
+    },
+    {
+      "name": "Pandey, Ram Dhari",
+      "affiliation": "Nicolaus Copernicus University in Toruń"
+    },
+    {
+      "name": "Jana, Subrata",
+      "affiliation": "Nicolaus Copernicus University in Toruń"
+    },
+    {
+      "name": "Samal, Prasanjit",
+      "affiliation": "National Institute of Science Education and Research"
+    },
+    {
+      "name": "Tecmer, Paweł",
+      "affiliation": "Nicolaus Copernicus University in Toruń"
+    },
+    {
+      "name": "Śmiga, Szymon",
+      "affiliation": "Nicolaus Copernicus University in Toruń"
+    }
+  ],
+  "keywords": [
+    "organic dyes",
+    "doped organic dyes",
+    "molecular geometries",
+    "DFT",
+    "TDDFT",
+    "density functional theory",
+    "frontier orbitals",
+    "charge transfer",
+    "dye-sensitized solar cells",
+    "DSSC",
+    "computational chemistry"
+  ],
+  "access_right": "open",
+  "license": "BSD-3-Clause",
+  "language": "eng",
+  "grants": [
+    {
+      "id": "2021/38/B/HS1/00001"
+    }
+  ]
+}
