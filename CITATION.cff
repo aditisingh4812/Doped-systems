@@ -1,0 +1,81 @@
+cff-version: 1.2.0
+
+title: "Computational Molecular Geometries for Doped Organic Dyes"
+
+message: "If you use these molecular geometries in your research, please cite the associated publications and this dataset."
+
+type: dataset
+
+authors:
+  - family-names: "Singh"
+    given-names: "Aditi"
+
+  - family-names: "Pandey"
+    given-names: "Ram Dhari"
+
+  - family-names: "Jana"
+    given-names: "Subrata"
+
+  - family-names: "Samal"
+    given-names: "Prasanjit"
+
+  - family-names: "Tecmer"
+    given-names: "Paweł"
+
+  - family-names: "Śmiga"
+    given-names: "Szymon"
+
+version: "1.0.0"
+
+date-released: "2026-09-08"
+
+repository-code: "https://github.com/aditisingh4812/Doped-systems"
+
+license: "BSD-3-Clause"
+
+keywords:
+  - organic dyes
+  - doped organic dyes
+  - molecular geometries
+  - density functional theory
+  - DFT
+  - TDDFT
+  - range-separated hybrid
+  - frontier orbitals
+  - charge transfer
+  - dye-sensitized solar cells
+  - DSSC
+  - computational chemistry
+
+abstract: >
+  Molecular geometries in XYZ format for systematically doped organic
+  dyes investigated using electronic-structure and excited-state
+  calculations. The dataset provides structural inputs for DFT and
+  TDDFT calculations, frontier-orbital analysis, charge-transfer and
+  excitation studies, and computational screening relevant to
+  dye-sensitized solar cells.
+
+references:
+  - type: article
+    authors:
+      - family-names: "Singh"
+        given-names: "Aditi"
+      - family-names: "Pandey"
+        given-names: "Ram Dhari"
+      - family-names: "Jana"
+        given-names: "Subrata"
+      - family-names: "Samal"
+        given-names: "Prasanjit"
+      - family-names: "Tecmer"
+        given-names: "Paweł"
+      - family-names: "Śmiga"
+        given-names: "Szymon"
+    title: "A Simplified Approach for Modulating Frontier Orbitals of Prototypical Organic Dyes for Efficient Dye-Sensitized Solar Cells"
+    year: 2026
+    doi: "10.48550/arXiv.2601.03394"
+    url: "https://arxiv.org/abs/2601.03394"
+
+ 
+    issue: 2
+    pages: 446-458
+    doi: "10.1021/acs.jpca.5c07039"
